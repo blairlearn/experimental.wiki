@@ -1,2 +1,3 @@
 This is the only page in the wiki.
-[file](/files)
+
+[file](/files/another-word-doc.docx "foo bar")
