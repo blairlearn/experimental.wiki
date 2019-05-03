@@ -1,2 +1,2 @@
 This is the only page in the wiki.
-[files](files)
+[file](files/word.doc.docx)
